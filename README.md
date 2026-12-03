@@ -11,6 +11,7 @@
 | [0268-missing-number](https://github.com/Ayaan6130/leetcode/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/Ayaan6130/leetcode/tree/master/0283-move-zeroes) |
 | [1512-number-of-good-pairs](https://github.com/Ayaan6130/leetcode/tree/master/1512-number-of-good-pairs) |
+| [1929-concatenation-of-array](https://github.com/Ayaan6130/leetcode/tree/master/1929-concatenation-of-array) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -58,4 +59,8 @@
 |  |
 | ------- |
 | [1512-number-of-good-pairs](https://github.com/Ayaan6130/leetcode/tree/master/1512-number-of-good-pairs) |
+## Simulation
+|  |
+| ------- |
+| [1929-concatenation-of-array](https://github.com/Ayaan6130/leetcode/tree/master/1929-concatenation-of-array) |
 <!---LeetCode Topics End-->
