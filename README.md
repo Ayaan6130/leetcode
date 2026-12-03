@@ -12,6 +12,7 @@
 | [0283-move-zeroes](https://github.com/Ayaan6130/leetcode/tree/master/0283-move-zeroes) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/Ayaan6130/leetcode/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/Ayaan6130/leetcode/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
+| [1480-running-sum-of-1d-array](https://github.com/Ayaan6130/leetcode/tree/master/1480-running-sum-of-1d-array) |
 | [1512-number-of-good-pairs](https://github.com/Ayaan6130/leetcode/tree/master/1512-number-of-good-pairs) |
 | [1672-richest-customer-wealth](https://github.com/Ayaan6130/leetcode/tree/master/1672-richest-customer-wealth) |
 | [1929-concatenation-of-array](https://github.com/Ayaan6130/leetcode/tree/master/1929-concatenation-of-array) |
@@ -61,6 +62,7 @@
 |  |
 | ------- |
 | [0238-product-of-array-except-self](https://github.com/Ayaan6130/leetcode/tree/master/0238-product-of-array-except-self) |
+| [1480-running-sum-of-1d-array](https://github.com/Ayaan6130/leetcode/tree/master/1480-running-sum-of-1d-array) |
 ## Counting
 |  |
 | ------- |
