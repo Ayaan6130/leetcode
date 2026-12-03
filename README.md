@@ -11,6 +11,7 @@
 | [0268-missing-number](https://github.com/Ayaan6130/leetcode/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/Ayaan6130/leetcode/tree/master/0283-move-zeroes) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/Ayaan6130/leetcode/tree/master/1295-find-numbers-with-even-number-of-digits) |
+| [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/Ayaan6130/leetcode/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1512-number-of-good-pairs](https://github.com/Ayaan6130/leetcode/tree/master/1512-number-of-good-pairs) |
 | [1929-concatenation-of-array](https://github.com/Ayaan6130/leetcode/tree/master/1929-concatenation-of-array) |
 ## Dynamic Programming
@@ -22,6 +23,7 @@
 | ------- |
 | [0217-contains-duplicate](https://github.com/Ayaan6130/leetcode/tree/master/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/Ayaan6130/leetcode/tree/master/0268-missing-number) |
+| [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/Ayaan6130/leetcode/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1512-number-of-good-pairs](https://github.com/Ayaan6130/leetcode/tree/master/1512-number-of-good-pairs) |
 ## Sorting
 |  |
@@ -29,6 +31,7 @@
 | [0015-3sum](https://github.com/Ayaan6130/leetcode/tree/master/0015-3sum) |
 | [0217-contains-duplicate](https://github.com/Ayaan6130/leetcode/tree/master/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/Ayaan6130/leetcode/tree/master/0268-missing-number) |
+| [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/Ayaan6130/leetcode/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 ## Two Pointers
 |  |
 | ------- |
@@ -65,4 +68,8 @@
 |  |
 | ------- |
 | [1929-concatenation-of-array](https://github.com/Ayaan6130/leetcode/tree/master/1929-concatenation-of-array) |
+## Counting Sort
+|  |
+| ------- |
+| [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/Ayaan6130/leetcode/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 <!---LeetCode Topics End-->
