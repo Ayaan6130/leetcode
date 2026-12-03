@@ -6,6 +6,7 @@
 | ------- |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Ayaan6130/leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0217-contains-duplicate](https://github.com/Ayaan6130/leetcode/tree/master/0217-contains-duplicate) |
+| [0283-move-zeroes](https://github.com/Ayaan6130/leetcode/tree/master/0283-move-zeroes) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -18,4 +19,8 @@
 |  |
 | ------- |
 | [0217-contains-duplicate](https://github.com/Ayaan6130/leetcode/tree/master/0217-contains-duplicate) |
+## Two Pointers
+|  |
+| ------- |
+| [0283-move-zeroes](https://github.com/Ayaan6130/leetcode/tree/master/0283-move-zeroes) |
 <!---LeetCode Topics End-->
