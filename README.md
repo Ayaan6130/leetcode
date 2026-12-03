@@ -10,6 +10,7 @@
 | [0238-product-of-array-except-self](https://github.com/Ayaan6130/leetcode/tree/master/0238-product-of-array-except-self) |
 | [0268-missing-number](https://github.com/Ayaan6130/leetcode/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/Ayaan6130/leetcode/tree/master/0283-move-zeroes) |
+| [1512-number-of-good-pairs](https://github.com/Ayaan6130/leetcode/tree/master/1512-number-of-good-pairs) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -19,6 +20,7 @@
 | ------- |
 | [0217-contains-duplicate](https://github.com/Ayaan6130/leetcode/tree/master/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/Ayaan6130/leetcode/tree/master/0268-missing-number) |
+| [1512-number-of-good-pairs](https://github.com/Ayaan6130/leetcode/tree/master/1512-number-of-good-pairs) |
 ## Sorting
 |  |
 | ------- |
@@ -39,6 +41,7 @@
 |  |
 | ------- |
 | [0268-missing-number](https://github.com/Ayaan6130/leetcode/tree/master/0268-missing-number) |
+| [1512-number-of-good-pairs](https://github.com/Ayaan6130/leetcode/tree/master/1512-number-of-good-pairs) |
 ## Binary Search
 |  |
 | ------- |
@@ -51,4 +54,8 @@
 |  |
 | ------- |
 | [0238-product-of-array-except-self](https://github.com/Ayaan6130/leetcode/tree/master/0238-product-of-array-except-self) |
+## Counting
+|  |
+| ------- |
+| [1512-number-of-good-pairs](https://github.com/Ayaan6130/leetcode/tree/master/1512-number-of-good-pairs) |
 <!---LeetCode Topics End-->
